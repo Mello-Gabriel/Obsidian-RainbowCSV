@@ -1,0 +1,13 @@
+# Obsidian local plugin settings
+data.json
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
+
+# Dependencies (if any are added later)
+node_modules/

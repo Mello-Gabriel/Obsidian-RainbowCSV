@@ -1,0 +1,11 @@
+{
+  "id": "rainbowcsv",
+  "name": "RainbowCSV",
+  "version": "2.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "RainbowCSV toolkit for Obsidian: 10-color highlighting, auto-delimiter, line numbers, horizontal scroll, multi-cursor editing, column selection, Sticky Header, Align/Shrink, CSVLint, SQL/RBQL queries, and Table mode.",
+  "author": "RainbowCSV (inspired by vscode_rainbow_csv by mechatroner)",
+  "authorUrl": "https://github.com/mechatroner/vscode_rainbow_csv",
+  "fundingUrl": "",
+  "isDesktopOnly": false
+}
